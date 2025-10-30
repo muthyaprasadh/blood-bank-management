@@ -1,0 +1,14 @@
+import React from 'react';
+
+const AdminInventory = () => {
+  return (
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <h1 className="text-3xl font-bold text-gray-900 mb-4">Inventory Management</h1>
+      <div className="p-8 bg-gray-100 rounded-lg text-center">
+        <p className="text-gray-500">🚧 Inventory Management coming soon! 🚧</p>
+      </div>
+    </div>
+  );
+};
+
+export default AdminInventory; 
